@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ensayos · Protección Vegetal</title>
+<link rel="stylesheet" href="portal.css?v=pie-molecula-1">
+<style>
+body.pv-ensayos{margin:0;background:#eff4ee;color:#183629;min-height:100vh;display:flex;flex-direction:column}
+.pv-ensayos main{flex:1;display:grid;place-items:center;width:100%;padding-block:clamp(10px,4vh,36px)}
+.pv-ensayos .ens-picker{width:min(1120px,calc(100% - 32px));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;border:1px solid #d0dfd1;border-radius:24px;background:#fff;box-shadow:0 17px 52px #143a2520}
+.pv-ensayos .ens-photo{position:relative;isolation:isolate;display:grid;align-items:end;min-width:0;min-height:415px;padding:clamp(20px,4vw,52px);background:#18392e;color:#fff}
+.pv-ensayos .ens-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 34%;z-index:-2}
+.pv-ensayos .ens-photo::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#142d26dc 4%,#14322527 46%,transparent 78%)}
+.pv-ensayos h1{margin:0;font-size:clamp(2.35rem,5vw,4.4rem);letter-spacing:-.052em;line-height:1.04;font-weight:760;text-wrap:balance;text-shadow:0 2px 15px #13271f66}
+.pv-ensayos .ens-choose{min-width:0;display:grid;place-items:center;padding:clamp(14px,4vw,52px);background:radial-gradient(ellipse at 100% 0,#f3f8ed,transparent 65%),white}
+.pv-ensayos .ens-cards{display:grid;gap:clamp(10px,2vh,18px);width:100%}
+.pv-ensayos .ens-logo{--icon:clamp(38px,5.1vw,64px);--accent:#c88a2e;--hue:#eeb84955;--lag:0s;position:relative;isolation:isolate;overflow:hidden;min-width:0;min-height:clamp(83px,15dvh,130px);display:flex;align-items:center;justify-content:center;gap:clamp(8px,1.35vw,16px);padding:10px 12px;border-radius:17px;border:1px solid #dce7db;background:#fbfcf9;color:#213c30;text-decoration:none}
+.pv-ensayos .ens-logo:hover,.pv-ensayos .ens-logo:focus-visible{text-decoration:none}
+.pv-ensayos a.ens-logo:hover,.pv-ensayos a.ens-logo:focus-visible{border-color:#8fb18a;background:#f2f8ef;color:#213c30}
+.pv-ensayos .ens-logo:focus-visible{outline:2px solid #24563a;outline-offset:2px}
+.pv-ensayos .ens-bc{--accent:#6a9f49;--hue:#a3d58466;--lag:.22s}
+.pv-ensayos .ens-emblem{width:var(--icon);height:var(--icon);position:relative;flex:none;display:grid;place-items:center;isolation:isolate}
+.pv-ensayos .ens-emblem img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:contain}
+.pv-ensayos .ens-dalbu-icon{width:100%;height:100%;display:block;overflow:hidden}
+.pv-ensayos .ens-dalbu-icon img{width:calc(var(--icon)*4.5625);height:var(--icon);max-width:none}
+.pv-ensayos .ens-orbit{position:absolute;inset:-4px;border-radius:50%;pointer-events:none;z-index:2;background:conic-gradient(from 0deg,transparent 0deg,transparent 277deg,var(--hue) 322deg,var(--accent) 358deg,transparent 360deg);mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1.5px));opacity:0;animation:ens-orbit 5s var(--lag) infinite}
+.pv-ensayos .ens-emblem::before{content:"";position:absolute;inset:-14%;background:radial-gradient(circle,var(--hue),transparent 69%);opacity:0;animation:ens-halo 5s var(--lag) infinite;pointer-events:none}
+.pv-ensayos .ens-word{display:inline-flex;min-width:0;align-items:center;white-space:nowrap;font:800 clamp(1.6rem,3.3vw,3.35rem)/1 Arial,sans-serif;letter-spacing:-.065em;animation:ens-word-settle 5s var(--lag) infinite}
+.pv-ensayos .ens-word span:last-child{color:#396d57}
+.pv-ensayos .ens-bc .ens-word span:last-child{color:#427545}
+@keyframes ens-orbit{0%{opacity:0;transform:rotate(-96deg)}8%{opacity:.92}32%{opacity:.9}47%,100%{opacity:0;transform:rotate(264deg)}}
+@keyframes ens-halo{0%,48%,100%{opacity:0;transform:scale(.88)}16%,28%{opacity:1;transform:scale(1.13)}}
+@keyframes ens-word-settle{0%,42%,100%{transform:translateX(0);opacity:1}9%{transform:translateX(3px);opacity:.76}22%{transform:translateX(0);opacity:1}}
+.pv-ensayos .ens-back{font-size:.86rem;white-space:nowrap}
+@media(max-width:670px){.pv-ensayos .ens-picker{grid-template-columns:1fr;border-radius:17px;width:calc(100% - 22px)}.pv-ensayos .ens-photo{min-height:0;height:clamp(95px,24dvh,183px);padding:12px 15px}.pv-ensayos .ens-choose{padding:12px}.pv-ensayos .ens-logo{min-height:64px}.pv-ensayos .ens-word{font-size:clamp(1.6rem,7vw,2.5rem)}}
+@media(prefers-reduced-motion:reduce){.pv-ensayos .ens-orbit,.pv-ensayos .ens-emblem::before,.pv-ensayos .ens-word{animation:none}}
+</style>
+</head>
+<body class="pv-ensayos">
+<header><div class="mast"><nav class="wrap" aria-label="Navegación principal"><a href="index.html#inicio" class="brand" aria-label="Volver al inicio de Protección Vegetal"><img class="mark" src="imagenes/proteccion-vegetal.svg?v=3#encabezado" width="40" height="40" alt=""><span class="nombre-pv">Protección Vegetal</span></a><a href="index.html#inicio" class="ens-back">← Inicio</a></nav></div></header>
+<main><section class="ens-picker" aria-labelledby="ens-titulo">
+<div class="ens-photo"><img src="imagenes/ensayos-parcelas.jpg" alt=""><h1 id="ens-titulo">Ensayos</h1></div>
+<div class="ens-choose"><div class="ens-cards" aria-label="Ensayos disponibles">
+<a class="ens-logo ens-dalbu" href="https://proteccionvegetal.github.io/dalbutrack-web/" aria-label="Abrir DalbuTrack"><span class="ens-emblem" aria-hidden="true"><span class="ens-dalbu-icon"><img src="imagenes/ensayo-dalbutrack.svg" alt=""></span><span class="ens-orbit"></span></span><span class="ens-word" aria-label="DalbuTrack"><span>Dalbu</span><span>Track</span></span></a>
+<a class="ens-logo ens-bc" aria-label="Abrir BioCotton" href="https://proteccionvegetal.github.io/biocotton/?origen=proteccion-vegetal"><span class="ens-emblem" aria-hidden="true"><img src="imagenes/ensayo-biocotton.svg" alt=""><span class="ens-orbit"></span></span><span class="ens-word"><span>Bio</span><span>Cotton</span></span></a>
+</div><nav aria-label="Otros ensayos" style="display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin:1rem auto">
+<a style="color:inherit;padding:.6em 1em;border:1px solid;border-radius:2em" href="https://proteccionvegetal.github.io/mambrincidex/">MambrinCidex</a>
+<a style="color:inherit;padding:.6em 1em;border:1px solid;border-radius:2em" href="https://proteccionvegetal.github.io/espomero/">Espomero</a>
+</nav></div>
+</section></main><footer class="pv-pie pv-pie-solo" aria-label="Créditos institucionales"><div class="wrap"><div class="pv-pie-creditos"><p class="pv-pie-instituciones"><a href="https://www.unne.edu.ar/" target="_blank" rel="noopener">Universidad Nacional del Nordeste</a><span class="pv-pie-punto" aria-hidden="true"></span><a href="https://www.agr.unne.edu.ar/" target="_blank" rel="noopener">Facultad de Ciencias Agrarias</a></p><p>&copy; 2026 Protección Vegetal &middot; UNNE - FCA</p></div></div></footer>
+</body></html>

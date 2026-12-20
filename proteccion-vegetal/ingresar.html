@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'">
+  <title>Ingresar · Protección Vegetal</title>
+  <link rel="stylesheet" href="portal.css?v=pie-compacto-2">
+  <link rel="stylesheet" href="cuenta-diseno.css?v=2">
+  <script src="cuenta-diseno.js?v=1" defer></script>
+</head>
+<body class="pv-pagina-ingreso acceso acceso-vista-ensayos">
+  <header class="mast"><nav class="wrap" aria-label="Navegación principal">
+    <a class="brand" href="index.html#inicio" aria-label="Volver a Protección Vegetal">
+      <img class="mark" src="imagenes/proteccion-vegetal.svg?v=3#encabezado" width="40" height="40" alt="">
+      <span>Protección Vegetal</span>
+    </a>
+    <a class="acceso-volver" href="index.html#inicio"><span aria-hidden="true">←</span> Volver a la portada</a>
+  </nav></header>
+  <main class="wrap acceso-marco">
+    <aside class="acceso-marca" aria-hidden="true"><img class="acceso-foto" src="imagenes/ensayos-parcelas.jpg" alt=""><p class="acceso-titulo-marca">Protección Vegetal</p></aside>
+    <div class="acceso-panel">
+      <div class="acceso-aviso"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg><p><strong>Vista previa</strong> · Las cuentas todavía no están habilitadas. Esta página no guarda ni envía datos.</p></div>
+      <section data-vista="ingresar" aria-labelledby="acceso-login-titulo">
+        <h1 id="acceso-login-titulo" tabindex="-1">Ingresar</h1>
+        <p class="acceso-bajada">Usá tu nombre de usuario o tu correo electrónico.</p>
+        <form method="post" autocomplete="off">
+          <fieldset disabled class="acceso-campos">
+            <div class="acceso-campo"><label for="acceso-identificador">Usuario o correo</label><input id="acceso-identificador" type="text" autocomplete="username" placeholder="Tu usuario o correo"></div>
+            <div class="acceso-campo"><label for="acceso-clave">Contraseña</label><input id="acceso-clave" type="password" autocomplete="current-password" placeholder="Tu contraseña"></div>
+            <button type="button" class="acceso-accion">Ingresar</button>
+          </fieldset>
+        </form>
+        <div class="acceso-ayuda" aria-label="Opciones de cuenta">
+          <p>¿No tenés cuenta? <a href="#registro">Registrate</a></p>
+          <p><a href="#recuperar-contrasena">Olvidé mi contraseña</a><span aria-hidden="true"> · </span><a href="#recuperar-usuario">Olvidé mi usuario</a></p>
+        </div>
+      </section>
+      <section data-vista="registro" aria-labelledby="acceso-registro-titulo" hidden>
+        <h1 id="acceso-registro-titulo" tabindex="-1">Crear cuenta</h1>
+        <p class="acceso-bajada">Completá tus datos para registrarte. La institución es opcional.</p>
+        <form method="post" autocomplete="off">
+          <fieldset disabled class="acceso-campos acceso-campos-dobles">
+            <div class="acceso-campo"><label for="registro-nombre">Nombre</label><input id="registro-nombre" type="text" autocomplete="given-name" placeholder="Tu nombre"></div>
+            <div class="acceso-campo"><label for="registro-apellido">Apellido</label><input id="registro-apellido" type="text" autocomplete="family-name" placeholder="Tu apellido"></div>
+            <div class="acceso-campo"><label for="registro-usuario">Nombre de usuario</label><input id="registro-usuario" type="text" autocomplete="username" placeholder="Ej. tu.usuario"></div>
+            <div class="acceso-campo"><label for="registro-correo">Correo electrónico</label><input id="registro-correo" type="email" autocomplete="email" placeholder="nombre@ejemplo.com"></div>
+            <div class="acceso-campo"><label for="registro-clave">Contraseña</label><input id="registro-clave" type="password" autocomplete="new-password" placeholder="Creá una contraseña"></div>
+            <div class="acceso-campo"><label for="registro-confirmacion">Confirmar contraseña</label><input id="registro-confirmacion" type="password" autocomplete="new-password" placeholder="Repetí la contraseña"></div>
+            <div class="acceso-ancho"><div class="acceso-campo"><label for="registro-institucion">Institución (opcional)</label><input id="registro-institucion" type="text" autocomplete="organization" placeholder="Universidad, organismo u otra institución"></div></div>
+            <button type="button" class="acceso-accion acceso-ancho">Crear cuenta</button>
+          </fieldset>
+        </form>
+        <div class="acceso-ayuda"><p>¿Ya tenés cuenta? <a href="#ingresar">Ingresá</a></p></div>
+      </section>
+      <section data-vista="recuperar-contrasena" aria-labelledby="acceso-clave-titulo" hidden>
+        <h1 id="acceso-clave-titulo" tabindex="-1">Recuperar contraseña</h1>
+        <p class="acceso-bajada">Usá el correo con el que te registraste para pedir un enlace de recuperación.</p>
+        <form method="post" autocomplete="off"><fieldset disabled class="acceso-campos">
+          <div class="acceso-campo"><label for="recuperar-clave-correo">Correo electrónico</label><input id="recuperar-clave-correo" type="email" autocomplete="email" placeholder="nombre@ejemplo.com"></div>
+          <button type="button" class="acceso-accion">Enviar enlace de recuperación</button>
+        </fieldset></form>
+        <div class="acceso-ayuda"><p><a href="#ingresar">Volver a ingresar</a></p></div>
+      </section>
+      <section data-vista="recuperar-usuario" aria-labelledby="acceso-usuario-titulo" hidden>
+        <h1 id="acceso-usuario-titulo" tabindex="-1">Recuperar usuario</h1>
+        <p class="acceso-bajada">Usá el correo con el que te registraste para pedir un recordatorio de tu usuario.</p>
+        <form method="post" autocomplete="off"><fieldset disabled class="acceso-campos">
+          <div class="acceso-campo"><label for="recuperar-usuario-correo">Correo electrónico</label><input id="recuperar-usuario-correo" type="email" autocomplete="email" placeholder="nombre@ejemplo.com"></div>
+          <button type="button" class="acceso-accion">Pedir recordatorio</button>
+        </fieldset></form>
+        <div class="acceso-ayuda"><p><a href="#ingresar">Volver a ingresar</a></p></div>
+      </section>
+    </div>
+  </main>
+  <footer class="pv-pie pv-pie-solo" aria-label="Créditos institucionales"><div class="wrap"><div class="pv-pie-creditos"><p class="pv-pie-instituciones"><a href="https://www.unne.edu.ar/" target="_blank" rel="noopener">Universidad Nacional del Nordeste</a><span class="pv-pie-punto" aria-hidden="true"></span><a href="https://www.agr.unne.edu.ar/" target="_blank" rel="noopener">Facultad de Ciencias Agrarias</a></p><p>&copy; 2026 Protección Vegetal &middot; UNNE - FCA</p></div></div></footer>
+</body>
+</html>
